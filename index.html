@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday! 🎂</title>
+    <meta name="description" content="A special birthday greeting for someone truly special.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Particle canvas for floating hearts -->
+    <canvas id="hearts-canvas"></canvas>
+
+    <!-- Magical entry overlay -->
+    <div id="entry-overlay">
+        <div class="entry-content">
+            <div class="envelope" id="envelope">
+                <div class="envelope-flap"></div>
+                <div class="envelope-body">
+                    <div class="letter-peek">💌</div>
+                </div>
+            </div>
+            <p class="entry-text">You have a special message</p>
+            <button id="open-btn" class="glow-btn">Open It ✨</button>
+        </div>
+    </div>
+
+    <!-- Main content -->
+    <main id="main-content" class="hidden">
+        <!-- Hero Section -->
+        <section id="hero" class="section">
+            <div class="hero-glow"></div>
+            <div class="hero-content">
+                <p class="hero-pretext reveal-text">Today is all about you</p>
+                <h1 class="hero-title">
+                    <span class="title-line reveal-text" style="--delay: 0.3s;">Happy</span>
+                    <span class="title-line cursive reveal-text" style="--delay: 0.6s;">Birthday!</span>
+                </h1>
+                <div class="hero-date reveal-text" style="--delay: 0.9s;">
+                    <span class="date-icon">🎂</span>
+                    <span>April 25, 2026</span>
+                </div>
+                <div class="scroll-indicator reveal-text" style="--delay: 1.4s;">
+                    <span>Scroll down</span>
+                    <div class="scroll-arrow">↓</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Message Section 1 -->
+        <section id="message-1" class="section message-section">
+            <div class="message-card glass-card scroll-reveal">
+                <div class="sparkle-corner top-left">✦</div>
+                <div class="sparkle-corner top-right">✦</div>
+                <p class="message-text">
+                    To someone who makes every room brighter just by walking in...
+                </p>
+            </div>
+        </section>
+
+        <!-- Qualities Section -->
+        <section id="qualities" class="section">
+            <h2 class="section-title scroll-reveal">Things I admire about you</h2>
+            <div class="qualities-grid">
+                <div class="quality-card glass-card scroll-reveal" style="--delay: 0.1s;">
+                    <div class="quality-emoji">💫</div>
+                    <h3>Your Smile</h3>
+                    <p>Super ganda ng smile mo kainlove</p>
+                </div>
+                <div class="quality-card glass-card scroll-reveal" style="--delay: 0.2s;">
+                    <div class="quality-emoji">🌸</div>
+                    <h3>Your Kindness</h3>
+                    <p>Napakabait mo kahit na nahihirapan ka na sa kasama mo.</p>
+                </div>
+                <div class="quality-card glass-card scroll-reveal" style="--delay: 0.3s;">
+                    <div class="quality-emoji">✨</div>
+                    <h3>Your Eyes</h3>
+                    <p>Napakaganda ng mga mata mo nakaka inlove, very charming.</p>
+                </div>
+                <div class="quality-card glass-card scroll-reveal" style="--delay: 0.4s;">
+                    <div class="quality-emoji">🦋</div>
+                    <h3>Your Strength</h3>
+                    <p>You always persevere despite of everything.</p>
+                </div>
+                <div class="quality-card glass-card scroll-reveal" style="--delay: 0.5s;">
+                    <div class="quality-emoji">🌙</div>
+                    <h3>Your Presence</h3>
+                    <p>Your presence always makes me happy.</p>
+                </div>
+                <div class="quality-card glass-card scroll-reveal" style="--delay: 0.6s;">
+                    <div class="quality-emoji">🎀</div>
+                    <h3>Your Heart</h3>
+                    <p>You care so deeply for others, and that's one of the most beautiful things about you.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Message Section 2 -->
+        <section id="message-2" class="section message-section">
+            <div class="message-card glass-card scroll-reveal">
+                <div class="sparkle-corner top-left">✦</div>
+                <div class="sparkle-corner top-right">✦</div>
+                <p class="message-text">
+                    I hope you know how truly special you are — not just today, but every single day.
+                    You deserve all the happiness in the world, and so much more.
+                </p>
+            </div>
+        </section>
+
+        <!-- Candle Section -->
+        <section id="candle-section" class="section">
+            <div class="candle-container scroll-reveal">
+                <h2 class="section-title">Make a wish 🌟</h2>
+                <p class="candle-subtitle">Click the candle to blow it out</p>
+                <div class="cake-wrapper">
+                    <div class="cake">
+                        <div class="candle" id="candle">
+                            <div class="flame-container" id="flame-container">
+                                <div class="flame"></div>
+                                <div class="flame inner-flame"></div>
+                                <div class="glow-effect"></div>
+                            </div>
+                            <div class="candle-body"></div>
+                        </div>
+                        <div class="cake-top"></div>
+                        <div class="cake-body">
+                            <div class="cake-decoration">
+                                <span>🎂</span>
+                            </div>
+                        </div>
+                        <div class="cake-bottom"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final Message -->
+        <section id="final-message" class="section message-section">
+            <div class="final-card glass-card scroll-reveal">
+                <div class="sparkle-corner top-left">✦</div>
+                <div class="sparkle-corner top-right">✦</div>
+                <div class="sparkle-corner bottom-left">✦</div>
+                <div class="sparkle-corner bottom-right">✦</div>
+                <p class="final-pretext">From the bottom of my heart,</p>
+                <p class="final-text">
+                    Thank you for being you. Thank you for every laugh, every conversation,
+                    and every moment we've shared. You mean more to me than you probably know.
+                    May the Almighty God bless you and guide you in every step of your life.
+                    💛
+                </p>
+                <p class="final-signature cursive">Happy Birthday, Criszyl. 🥂</p>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-hearts">
+                <span>💖</span><span>💖</span><span>💖</span>
+            </div>
+            <p class="footer-text">Ginawa ni Aizen para sayo</p>
+        </footer>
+    </main>
+
+    <!-- Confetti canvas -->
+    <canvas id="confetti-canvas"></canvas>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
